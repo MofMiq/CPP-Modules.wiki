@@ -109,8 +109,12 @@ class CerealPack : public Carton, public Contents
 
 * The solution to this problem is ‘virtual’ keyword. We make the classes ‘Faculty’ and ‘Student’ as virtual base classes to avoid two copies of ‘Person’ in ‘TA’ class.
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/diamond_problem.png" width="600"/>
+</div>
 
 * How does virtual solve the diamond problem? Virtual inheritance means that there will be only 1 instance of the base A class not 2
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/virtual.png" width="600"/>
+</div>
