@@ -80,7 +80,9 @@ int main() {
   * Logical operators
   * Bitwise operators
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/overview_operators.png" width="800"/>
+</div>
 
 * Operator overloading allows you to define or change the behaviour of an operator in your program. Operators are essentially just functions
 
