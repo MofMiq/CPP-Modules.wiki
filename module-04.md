@@ -138,7 +138,9 @@ int main()
   * **Compile time polymorphism** (early binding / static polymorphism) - static in nature
   * **Runtime polymorphism** (late binding / dynamic polymorphism)
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/polymorphism.png" width="800"/>
+</div>
 
 ## Virtual functions
 * By marking the function in the base class as `virtual`, you have the possibility of overriding this function in the derived class. This is key to allow polymorphism to work.
