@@ -11,7 +11,7 @@ Welcome to the CPP-Modules wiki! This Wiki contains what I've learn in the C++ m
 * [module02: function overload](https://github.com/MofMiq/CPP-Modules/wiki/module-02)
 * [module03: inheritance](https://github.com/MofMiq/CPP-Modules/wiki/module-03)
 * [module04: subtype polymorphism](https://github.com/MofMiq/CPP-Modules/wiki/module-04)
-* module05: exceptions
-* module06: casts
-* module07: templates
-* module08: STL containers & algorithms
+* [module05: exceptions](https://github.com/MofMiq/CPP-Modules/wiki/module-05)
+* [module06: casts](https://github.com/MofMiq/CPP-Modules/wiki/module-06)
+* [module07: templates](https://github.com/MofMiq/CPP-Modules/wiki/module-07)
+* [module08: STL containers & algorithms](https://github.com/MofMiq/CPP-Modules/wiki/module-08)
