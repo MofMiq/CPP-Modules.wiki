@@ -81,7 +81,9 @@ int main()
       * `unordered_multiset`: a collection of keys, hashed by keys
       * `unordered_multimap`: a collection of key-value pairs, hashed by keys
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/Sequence-and-Unordered-Containers-in-C-STL.png" width="1200"/>
+</div>
 
 ## std::vector
 * Vectors are `sequence containers` representing arrays that can change in size.
