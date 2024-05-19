@@ -134,7 +134,9 @@ void test4()
 ## Nested try blocks
 * You can nest a try block inside another try block. Each try block has its own set of catch blocks to handle exceptions that may be thrown within it, and the catch blocks for a try block are only invoked for exceptions thrown within that try block.
 
-image
+<div align="center">
+  <img src="https://github.com/MofMiq/CPP-Modules/blob/main/wikiImgs/nested_try_blocks.png" width="600"/>
+</div>
 
 ## Add custom exception class
 > Example
