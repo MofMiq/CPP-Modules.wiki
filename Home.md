@@ -7,10 +7,10 @@ Welcome to the CPP-Modules wiki! This Wiki contains what I've learn in the C++ m
 > Learnings in modules
 
 * [module00: basic concepts](https://github.com/MofMiq/CPP-Modules/wiki/module-00)
-* module01: new, references, file streams
-* module02: function overload
-* module03: inheritance
-* module04: subtype polymorphism
+* [module01: new, references, file streams](https://github.com/MofMiq/CPP-Modules/wiki/module-01)
+* [module02: function overload](https://github.com/MofMiq/CPP-Modules/wiki/module-02)
+* [module03: inheritance](https://github.com/MofMiq/CPP-Modules/wiki/module-03)
+* [module04: subtype polymorphism](https://github.com/MofMiq/CPP-Modules/wiki/module-04)
 * module05: exceptions
 * module06: casts
 * module07: templates
